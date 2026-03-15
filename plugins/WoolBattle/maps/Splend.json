@@ -1,0 +1,8 @@
+{
+  "mapSpawn": [0, 100, 0],
+  "lobbySpawn": [-6, 100, 8],
+  "maxHeight": 120,
+  "minHeight": 0,
+  "teamSpawns": [[-29, 93, 0], [0, 93, 30], [0, 93, -29], [30, 93, 0]],
+  "gameWorld": "world"
+}

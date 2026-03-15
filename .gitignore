@@ -1,0 +1,27 @@
+# JARs
+*.jar
+
+# Logs
+logs/
+
+# Auto-generated / cache
+cache/
+libraries/
+versions/
+debug/
+plugins/.paper-remapped/
+version_history.json
+session.lock
+
+# Claude Code local settings
+.claude/
+.console_history
+
+# Player data
+usercache.json
+banned-ips.json
+banned-players.json
+
+# Plugin metrics/stats (auto-generated)
+plugins/bStats/
+plugins/spark/

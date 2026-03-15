@@ -1,0 +1,57 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:barrier": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:orange_wool": 1
+    },
+    "minecraft:mined": {
+      "minecraft:orange_wool": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:yellow_carpet": 3
+    },
+    "minecraft:used": {
+      "minecraft:red_wool": 206,
+      "minecraft:shears": 1,
+      "minecraft:barrier": 9,
+      "minecraft:snowball": 3,
+      "minecraft:orange_wool": 19,
+      "minecraft:purple_wool": 225,
+      "minecraft:egg": 81,
+      "minecraft:lime_wool": 50,
+      "minecraft:yellow_wool": 1250,
+      "minecraft:ender_pearl": 66,
+      "minecraft:bow": 195,
+      "minecraft:blue_wool": 143,
+      "minecraft:fishing_rod": 128
+    },
+    "minecraft:broken": {
+      "minecraft:fishing_rod": 8
+    },
+    "minecraft:custom": {
+      "minecraft:talked_to_villager": 21,
+      "minecraft:time_since_rest": 734573,
+      "minecraft:walk_one_cm": 294624,
+      "minecraft:leave_game": 69,
+      "minecraft:walk_under_water_one_cm": 1188,
+      "minecraft:damage_taken": 40,
+      "minecraft:damage_dealt": 0,
+      "minecraft:play_time": 734573,
+      "minecraft:jump": 5141,
+      "minecraft:time_since_death": 734573,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 545239,
+      "minecraft:fall_one_cm": 574404,
+      "minecraft:swim_one_cm": 3196,
+      "minecraft:total_world_time": 734573,
+      "minecraft:fly_one_cm": 1783070,
+      "minecraft:walk_on_water_one_cm": 1462,
+      "minecraft:crouch_one_cm": 73650,
+      "minecraft:sneak_time": 22697,
+      "minecraft:climb_one_cm": 12263
+    }
+  },
+  "DataVersion": 4671
+}

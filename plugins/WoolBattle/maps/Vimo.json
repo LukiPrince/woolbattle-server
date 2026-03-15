@@ -1,0 +1,8 @@
+{
+  "mapSpawn": [0, 71, 28],
+  "lobbySpawn": [-6, 100, 8],
+  "maxHeight": 100,
+  "minHeight": 0,
+  "teamSpawns": [[0, 66, 57], [0, 66, 0], [-29, 66, 28], [28, 66, 28]],
+  "gameWorld": "vimo"
+}
