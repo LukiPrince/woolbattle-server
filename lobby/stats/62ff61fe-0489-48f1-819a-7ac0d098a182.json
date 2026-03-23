@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:snowball": 19,
+      "minecraft:ender_pearl": 26,
+      "minecraft:bow": 152,
+      "minecraft:fishing_rod": 30,
+      "minecraft:blue_wool": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 26196,
+      "minecraft:walk_one_cm": 73537,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 26196,
+      "minecraft:damage_dealt": 0,
+      "minecraft:jump": 453,
+      "minecraft:time_since_death": 26196,
+      "minecraft:sprint_one_cm": 68490,
+      "minecraft:fall_one_cm": 21344,
+      "minecraft:total_world_time": 26196,
+      "minecraft:fly_one_cm": 168024,
+      "minecraft:crouch_one_cm": 1181,
+      "minecraft:sneak_time": 662,
+      "minecraft:climb_one_cm": 6066
+    }
+  },
+  "DataVersion": 4671
+}
