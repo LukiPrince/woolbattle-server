@@ -1,5 +1,5 @@
 {
-  "mongodb": "mongodb://localhost:27017",
+  "database": "plugins/WoolBattle/woolbattle.db",
   "mapName": "Splend",
   "defaultLives": 10,
   "spawnProtectionAfterDeath": 5,
